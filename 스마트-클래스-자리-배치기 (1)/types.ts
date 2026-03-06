@@ -1,12 +1,12 @@
 
-export interface Student {
+export interface SeatingStudent {
   id: string;
   name: string;
 }
 
 export interface Seat {
   id: number;
-  student: Student | null;
+  student: SeatingStudent | null;
   isRevealed: boolean;
   isExcluded: boolean;
   pinnedStudentId: string | null;

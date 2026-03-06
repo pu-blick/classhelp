@@ -2,11 +2,11 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { X, Play, RefreshCw, Download, FileUp, Award, Type, Plus, Minus, Users } from 'lucide-react';
 import * as XLSX from 'xlsx';
-import { Student, RouletteItem } from '../types';
+import { SeatingStudent, RouletteItem } from '../types';
 
 interface RouletteProps {
   onClose: () => void;
-  students: Student[];
+  students: SeatingStudent[];
 }
 
 const ITEM_HEIGHT = 88;
